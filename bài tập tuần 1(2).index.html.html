@@ -1,0 +1,253 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Summer Camp</title>
+    <style>
+        :root {
+            --primary: #4A90E2;
+            --secondary: #FF9F43;
+            --bg: #F5F7FA;
+            --text: #2D3436;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+        h1 {
+            text-align: center;
+            color: var(--primary);
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #636E72;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+        .day-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--primary);
+        }
+        .day-title {
+            font-size: 1.5em;
+            color: var(--primary);
+            margin-top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .btn-video {
+            display: inline-block;
+            background-color: var(--secondary);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin: 10px 10px 10px 0;
+            transition: transform 0.2s;
+        }
+        .btn-video:hover {
+            transform: scale(1.05);
+        }
+        .quiz-section {
+            background-color: #F8F9FA;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        .question {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        .options {
+            margin-left: 20px;
+            list-style-type: lower-alpha;
+        }
+        .answer {
+            display: none;
+            background-color: #E8F5E9;
+            color: #2E7D32;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        .btn-answer {
+            background-color: #E0E0E0;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 5px;
+            font-size: 0.9em;
+        }
+        .btn-answer:hover {
+            background-color: #D5D5D5;
+        }
+        .task-box {
+            background-color: #E3F2FD;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid #2196F3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>?? Tr?i Hè Khoa H?c C?a Nicky & Thái Son</h1>
+    <p class="subtitle">Khám phá Vu tr? và Trái Ð?t (Tu?n 1: 08/06 - 14/06)</p>
+
+    <!-- Ngày 1 -->
+    <div class="day-card">
+        <h2 class="day-title">Th? Hai (08/06): H? M?t Tr?i ??</h2>
+        <div>
+            <a href="https://youtu.be/w36yxLgwUOc" target="_blank" class="btn-video">?? Xem Video Ti?ng Anh</a>
+            <a href="https://youtu.be/yzIWDP8Y-KM" target="_blank" class="btn-video" style="background-color: #E74C3C;">?? Xem Video Ti?ng Vi?t</a>
+        </div>
+        
+        <div class="quiz-section">
+            <h3>?? Interactive Quiz</h3>
+            
+            <div class="question">1. What is the center of our Solar System?</div>
+            <ul class="options"><li>The Earth</li><li>The Sun</li><li>The Moon</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans1-1')">?? Xem dáp án</button>
+            <div id="ans1-1" class="answer">Ðáp án: The Sun</div>
+
+            <div class="question">2. Which planet is the smallest?</div>
+            <ul class="options"><li>Mars</li><li>Mercury</li><li>Jupiter</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans1-2')">?? Xem dáp án</button>
+            <div id="ans1-2" class="answer">Ðáp án: Mercury (Sao Th?y)</div>
+
+            <div class="question">3. Which planet is the largest?</div>
+            <ul class="options"><li>Saturn</li><li>Earth</li><li>Jupiter</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans1-3')">?? Xem dáp án</button>
+            <div id="ans1-3" class="answer">Ðáp án: Jupiter (Sao M?c)</div>
+
+            <div class="question">4. What is Earth's position from the Sun?</div>
+            <ul class="options"><li>1st</li><li>2nd</li><li>3rd</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans1-4')">?? Xem dáp án</button>
+            <div id="ans1-4" class="answer">Ðáp án: 3rd</div>
+
+            <div class="question">5. What do we call the path a planet takes around the Sun?</div>
+            <ul class="options"><li>Orbit</li><li>Road</li><li>Line</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans1-5')">?? Xem dáp án</button>
+            <div id="ans1-5" class="answer">Ðáp án: Orbit (Qu? d?o)</div>
+        </div>
+    </div>
+
+    <!-- Ngày 2 -->
+    <div class="day-card">
+        <h2 class="day-title">Th? Ba (09/06): C?u t?o Trái Ð?t ??</h2>
+        <div>
+            <a href="https://youtu.be/eXiVGEEPQ6c" target="_blank" class="btn-video">?? Xem Video (Peekaboo Kidz)</a>
+        </div>
+        
+        <div class="quiz-section">
+            <h3>?? Interactive Quiz</h3>
+            
+            <div class="question">1. Which is the hottest layer of the Earth?</div>
+            <ul class="options"><li>Crust</li><li>Mantle</li><li>Core</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans2-1')">?? Xem dáp án</button>
+            <div id="ans2-1" class="answer">Ðáp án: Core (Lõi)</div>
+
+            <div class="question">2. Which is the outermost layer?</div>
+            <ul class="options"><li>Crust</li><li>Mantle</li><li>Core</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans2-2')">?? Xem dáp án</button>
+            <div id="ans2-2" class="answer">Ðáp án: Crust (L?p v?)</div>
+
+            <div class="question">3. Which layer is the thickest?</div>
+            <ul class="options"><li>Crust</li><li>Mantle</li><li>Core</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans2-3')">?? Xem dáp án</button>
+            <div id="ans2-3" class="answer">Ðáp án: Mantle (L?p Manti)</div>
+
+            <div class="question">4. Which layer do humans live on?</div>
+            <ul class="options"><li>Crust</li><li>Core</li><li>Mantle</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans2-4')">?? Xem dáp án</button>
+            <div id="ans2-4" class="answer">Ðáp án: Crust</div>
+
+            <div class="question">5. The inner core is mostly made of what?</div>
+            <ul class="options"><li>Water</li><li>Rock</li><li>Metal/Iron</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans2-5')">?? Xem dáp án</button>
+            <div id="ans2-5" class="answer">Ðáp án: Metal/Iron (Kim lo?i/S?t)</div>
+        </div>
+    </div>
+
+    <!-- Ngày 3 -->
+    <div class="day-card">
+        <h2 class="day-title">Th? Tu (10/06): T?i sao có Ngày và Ðêm? ????</h2>
+        <div>
+            <a href="https://youtu.be/MtRzy2TJAOQ" target="_blank" class="btn-video">?? Xem Video (SciShow)</a>
+        </div>
+        
+        <div class="quiz-section">
+            <h3>?? Interactive Quiz</h3>
+            
+            <div class="question">1. How long does it take for Earth to complete one rotation?</div>
+            <ul class="options"><li>12 hours</li><li>24 hours</li><li>365 days</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans3-1')">?? Xem dáp án</button>
+            <div id="ans3-1" class="answer">Ðáp án: 24 hours</div>
+
+            <div class="question">2. What gives Earth light and heat?</div>
+            <ul class="options"><li>The Moon</li><li>The Sun</li><li>The Stars</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans3-2')">?? Xem dáp án</button>
+            <div id="ans3-2" class="answer">Ðáp án: The Sun</div>
+
+            <div class="question">3. When our side of Earth faces the Sun, it is...?</div>
+            <ul class="options"><li>Day</li><li>Night</li><li>Winter</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans3-3')">?? Xem dáp án</button>
+            <div id="ans3-3" class="answer">Ðáp án: Day (Ngày)</div>
+
+            <div class="question">4. When our side faces away from the Sun, it is...?</div>
+            <ul class="options"><li>Day</li><li>Night</li><li>Summer</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans3-4')">?? Xem dáp án</button>
+            <div id="ans3-4" class="answer">Ðáp án: Night (Ðêm)</div>
+
+            <div class="question">5. Does the Sun move around the Earth?</div>
+            <ul class="options"><li>Yes</li><li>No, the Earth rotates</li></ul>
+            <button class="btn-answer" onclick="toggleAnswer('ans3-5')">?? Xem dáp án</button>
+            <div id="ans3-5" class="answer">Ðáp án: No, the Earth rotates (Không, Trái Ð?t t? quay)</div>
+        </div>
+    </div>
+
+    <!-- Ch? Nh?t -->
+    <div class="day-card">
+        <h2 class="day-title">Ch? Nh?t (14/06): Ôn t?p & Sáng t?o ??</h2>
+        <div class="task-box">
+            <h3>Nhi?m v? d?c bi?t:</h3>
+            <p>S? d?ng Canva d? thi?t k? m?t so d? tu duy (Mindmap) v? <strong>The Solar System</strong>.</p>
+            <p><strong>Yêu c?u:</strong> Hình ?nh ph?i du?c thi?t k? d?ng song ng? ho?c hoàn toàn b?ng ti?ng Anh. Tuy?t d?i không d? text ti?ng Vi?t xu?t hi?n trên hình ?nh xu?t ra cu?i cùng.</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function toggleAnswer(id) {
+        var element = document.getElementById(id);
+        if (element.style.display === "block") {
+            element.style.display = "none";
+        } else {
+            element.style.display = "block";
+        }
+    }
+</script>
+
+</body>
+</html>
